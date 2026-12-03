@@ -1,0 +1,537 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Healthcare and Medical Care Center</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+
+        /* General Styling */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fffaf5;
+            color: #40352e;
+        }
+
+       
+
+        header {
+            background-color: #008080;
+            color: white;
+            padding: 22px 35px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        header h1 {
+            font-size: 26px;
+        }
+
+        /* Navigation */
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+      
+
+        .banner {
+            background-color: #0f9191;
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        .banner h2 {
+            color: #f8a2e1;
+            font-size: 34px;
+            margin-bottom: 15px;
+        }
+
+        .banner p {
+            font-size: 18px;
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+
+        .button {
+            display: inline-block;
+            background-color: #008b8b;
+            color: white;
+            padding: 13px 28px;
+            text-decoration: none;
+            border-radius: 25px;
+        }
+
+        .button:hover {
+            background-color: #006666;
+        }
+
+       
+
+        section {
+            padding: 40px 25px;
+        }
+
+        section h2 {
+            text-align: center;
+            color: #008080;
+            margin-bottom: 25px;
+        }
+
+       
+
+        .about {
+            text-align: center;
+            line-height: 1.8;
+        }
+
+       
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            border-bottom: 4px solid #008b8b;
+            box-shadow: 0 2px 8px #ccc;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 12px;
+        }
+
+        .card h3 {
+            color: #008080;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            line-height: 1.6;
+        }
+
+       
+
+        .emergency {
+            background-color: #ffe5d5;
+            margin: 20px 35px;
+            padding: 35px;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        .emergency h2 {
+            color: #c44720;
+        }
+
+        .emergency h3 {
+            color: #a94712;
+            margin-top: 15px;
+        }
+
+     
+
+        .firstaid {
+            background-color: #fff0d9;
+            line-height: 2;
+        }
+
+        .firstaid ul {
+            margin-left: 30px;
+        }
+
+
+        
+
+        .contact {
+            background-color: #008080;
+            color: white;
+            text-align: center;
+            line-height: 2;
+        }
+
+        .contact h2 {
+            color: #ffe0b2;
+        }
+
+     
+
+        footer {
+            background-color: #004d4d;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            line-height: 1.8;
+        }
+
+       
+
+        @media (max-width: 700px) {
+
+            header {
+                flex-direction: column;
+                gap: 18px;
+                text-align: center;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 7px;
+            }
+
+            .services {
+                grid-template-columns: 1fr;
+            }
+
+            .banner h2 {
+                font-size: 26px;
+            }
+
+            .emergency {
+                margin: 15px;
+            }
+
+            section {
+                padding: 25px 15px;
+            }
+ 
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+ 
+
+    <header>
+
+        <h1>HEALTHCARE CENTER</h1>
+
+       
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#emergency">Emergency</a>
+            <a href="#firstaid">First Aid</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </header>
+
+   
+
+    <section class="banner" id="home">
+
+        <h2>Your Health, Our Priority</h2>
+
+        <p>
+            Welcome to our Healthcare Information Website.
+            Learn about medical services, healthy food,
+            fitness, emergency care and disease prevention.
+            Stay healthy and live a better life.
+        </p>
+
+        <a href="#services" class="button">
+            Explore Our Services
+        </a>
+
+    </section>
+
+   
+
+    <section class="about" id="about">
+
+        <h2>About Us</h2>
+
+        <p>
+            Our Healthcare Information Center provides
+            useful information about health, fitness,
+            nutrition, medical facilities and disease
+            prevention. 
+        </p>
+        <p>We provide video calls and normal phone calls
+        with specialized doctors in different medical
+        categories. Patients can choose their preferred
+        doctor and book an available time slot for
+        consultation.</p>
+          <p>
+        Our goal is to make healthcare services
+        accessible, convenient and easy for everyone.
+    </p>
+
+    </section>
+
+   
+
+    <section id="services">
+
+        <h2>Our Healthcare Services</h2>
+
+        <div class="services">
+
+            <!-- Service 1 -->
+
+            <div class="card">
+
+                <img src="https://malabarmedicalcentre.com.au/wp-content/uploads/2025/03/Womens-Health-Issue.png"
+                     alt="General Healthcare">
+
+                <h3>🩺 General Health</h3>
+
+                <p>
+                    Learn about general health,
+                    regular checkups and disease prevention.
+                </p>
+
+            </div>
+
+         
+
+            <div class="card">
+
+                <img src="https://lifedailydeals.com/storage/2024/02/The-Ultimate-Guide-to-Best-Nutrition-Food-Choices-1024x703.jpg"
+                     alt="Healthy Nutrition">
+
+                <h3>🥗 Nutrition</h3>
+
+                <p>
+                    Get information about healthy food,
+                    fruits, vegetables and balanced diets.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48"
+                     alt="Fitness">
+
+                <h3>🏃 Fitness</h3>
+
+                <p>
+                    Discover exercises and physical
+                    activities to maintain fitness.
+                </p>
+
+            </div>
+
+          
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88"
+                     alt="Mental Wellness">
+
+                <h3>❤️ Mental Health</h3>
+
+                <p>
+                    Understand the importance of
+                    mental health and emotional wellness.
+                </p>
+
+            </div>
+
+       
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1615461066841-6116e61058f4"
+                     alt="Blood Donation">
+
+                <h3>🩸 Blood Donation</h3>
+
+                <p>
+                    Blood donation helps patients
+                    undergoing surgery and people
+                    with serious blood disorders.
+                </p>
+
+            </div>
+>
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118"
+                     alt="Diagnostic Testing">
+
+                <h3>🔬 Diagnostic Testing</h3>
+
+                <p>
+                    Blood tests, X-rays and scans
+                    help doctors identify health problems.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <img src="https://assets.thehansindia.com/h-upload/2021/08/26/1104250-vaccinr.jpg"
+                     alt="Vaccination">
+
+                <h3>💉 Vaccination</h3>
+
+                <p>
+                    Vaccines protect people against
+                    infectious diseases and help
+                    prevent the spread of illness.
+                </p>
+
+            </div>
+
+          
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1584982751601-97dcc096659c"
+                     alt="Dental Care">
+
+                <h3>🦷 Dental Care</h3>
+
+                <p>
+                    Dental care helps prevent tooth
+                    decay, gum infections and
+                    other oral health problems.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <img src="https://dj3im2gm3txew.cloudfront.net/pub/media/wysiwyg/image-folder/glasses/eye/how-to-detect-diseases/Eye-Health-Check-9-Eye-Diagnostic-Tests-Mobile-Banner-770x900.jpeg"
+                     alt="Eye Care">
+
+                <h3>👁 Eye Care</h3>
+
+                <p>
+                    Regular eye examinations help
+                    identify vision problems
+                    and protect eyesight.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <section class="emergency" id="emergency">
+
+        <h2>🚑 Emergency Healthcare</h2>
+
+        <p>
+            In case of a serious medical emergency,
+            contact emergency services immediately.
+        </p>
+
+        <h3>Emergency Number: 108(India)</h3>
+
+    </section>
+
+ 
+
+    <section class="firstaid" id="firstaid">
+
+        <h2>Basic First Aid Information</h2>
+
+        <ul>
+
+            <li>
+                For minor cuts, gently clean the wound
+                and cover it with a sterile dressing.
+            </li>
+
+            <li>
+                For burns, cool the affected area
+                under cool running water for 20 minutes.
+            </li>
+
+            <li>
+                For suspected fractures, keep the
+                injured area still and seek medical help.
+            </li>
+
+            <li>
+                For severe bleeding, apply firm
+                direct pressure with a clean cloth
+                and get emergency help.
+            </li>
+
+            <li>
+                If someone is unconscious and not
+                breathing normally, call emergency
+                services and begin CPR if trained.
+            </li>
+
+        </ul>
+
+    </section>
+    
+
+
+  
+    <section class="contact" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Email: healthcare@example.com</p>
+
+        <p>Phone: +91 9876543210</p>
+
+        <p>Address: Healthcare Information Center, India</p>
+
+    </section>
+
+  
+
+    <footer>
+
+        <p>© 2026 Healthcare Information Website</p>
+
+        <p>Stay Healthy, Stay Happy!</p>
+
+        <p>Health Awareness for Everyone</p>
+
+    </footer>
+
+</body>
+</html>
